@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Show and Hide Div using jQuery</title>
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#show").click(function () {
+                $("#box").show();
+            });
+
+            $("#hide").click(function () {
+                $("#box").hide();
+            });
+
+        });
+    </script>
+
+    <style>
+        #box{
+            width:200px;
+            height:100px;
+            background-color:lightblue;
+            margin-top:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="show">Show</button>
+    <button id="hide">Hide</button>
+
+    <div id="box">
+        This is a div box
+    </div>
+
+</body>
+</html>

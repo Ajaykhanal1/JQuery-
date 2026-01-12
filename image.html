@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hide and Show Image</title>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+$(document).ready(function(){
+
+    $("#hide").click(function(){
+        $("#img").hide();
+    });
+
+    $("#show").click(function(){
+        $("#img").show();
+    });
+
+});
+</script>
+</head>
+
+<body>
+
+<button id="hide">Hide Image</button>
+<button id="show">Show Image</button><br><br>
+
+<img id="img" src="https://tse1.mm.bing.net/th/id/OIP.LfpUR3b3wkHtEIrGRrW0CwHaEK?pid=Api&P=0&h=220" width="200">
+
+</body>
+</html>

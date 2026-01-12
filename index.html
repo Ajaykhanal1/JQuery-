@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jquery</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css"
+    />
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  </head>
+  <body>
+    <input type="" id="date" />
+
+    <div id="dialog" title="My Dialog">This is a dialog box.</div>
+    <div id="slider"></div>
+
+    <div id="accordion">
+      <h3>Section 1</h3>
+      <div><p>Content 1</p></div>
+
+      <h3>Section 2</h3>
+      <div><p>Content 2</p></div>
+    </div>
+
+    <script>
+      $(function () {
+        $("#accordion").accordion();
+      });
+    </script>
+    <div id="tabs">
+      <ul>
+        <li><a href="#t1">Tab 1</a></li>
+        <li><a href="#t2">Tab 2</a></li>
+      </ul>
+
+      <div id="t1">Content 1</div>
+      <div id="t2">Content 2</div>
+    </div>
+
+    <script>
+      $(function () {
+        $("#tabs").tabs();
+      });
+    </script>
+    <div id="drag">Drag me</div>
+    <div id="drop">Drop here</div>
+
+    <script>
+      $(function () {
+        $("#drag").draggable();
+        $("#drop").droppable({
+          drop: function () {
+            alert("Dropped!");
+          },
+        });
+      });
+    </script>
+    <div id="box">Resize Me</div>
+
+    <script>
+      $(function () {
+        $("#box").resizable();
+      });
+    </script>
+
+    <script>
+      $(function () {
+        $("#date").datepicker();
+      });
+
+      $(function () {
+        $("#dialog").dialog();
+      });
+
+      $(function () {
+        $("#slider").slider();
+      });
+    </script>
+  </body>
+</html>
